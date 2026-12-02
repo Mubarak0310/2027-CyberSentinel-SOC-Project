@@ -2,5 +2,4 @@
 zenv/
 **/__pycache__/
 *.log
-image*.png
-project_report.md.resolved
+.DS_Store
