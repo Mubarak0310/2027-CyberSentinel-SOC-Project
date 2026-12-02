@@ -1,0 +1,48 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+env/
+.env/
+zenv/
+
+# Large model weights
+*.safetensors
+*.bin
+model.safetensors
+training_args.bin
+*.h5
+*.ckpt
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled output
+dist/
+tmp/
+out-tsc/
+*.tsbuildinfo
+
+# Logs & caches
+.cache/
+.local/
+*.log
+npm-debug.log*
+yarn-error.log*
+testem.log*
+libpeerconnection.log
+coverage/
+
+# IDEs and OS files
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
